@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:19:19.514Z",
+  "updated_at": "2026-11-28T17:19:40.549Z",
   "totals": {
     "Dominic Richards": 35,
     "Tom Swithenbank": 114,
@@ -9,7 +9,7 @@
     "Harry Tilston": 3,
     "Joe Clarke": 33,
     "Amie-Leigh Williams": 15,
-    "Rob Barr": 14,
+    "Rob Barr": 15,
     "Jack Waller": 9,
     "Leo Seal": 7,
     "Tom Ravenscroft": 8,
@@ -2641,6 +2641,15 @@
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "310",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "true_120363432007021079@g.us_3A0EC38F35F87C70D9B2_207520018784433@lid",
+      "ts": 1795886379,
+      "sender": "Rob Barr",
+      "count": 1,
+      "message": "311",
       "away_goal": false,
       "hattrick": false
     }
