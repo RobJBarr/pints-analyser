@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:26:19.144Z",
+  "updated_at": "2026-11-28T21:27:17.487Z",
   "totals": {
     "Dominic Richards": 38,
     "Tom Swithenbank": 119,
@@ -11,7 +11,7 @@
     "Amie-Leigh Williams": 15,
     "Rob Barr": 21,
     "Jack Waller": 10,
-    "Leo Seal": 11,
+    "Leo Seal": 12,
     "Tom Ravenscroft": 9,
     "Thomas Bebbington": 8,
     "Wes Oultram": 6
@@ -2938,7 +2938,7 @@
       "ts": 1795901176,
       "sender": "Tom Swithenbank",
       "count": 1,
-      "message": "345",
+      "message": "343",
       "away_goal": false,
       "hattrick": false
     },
@@ -2947,7 +2947,16 @@
       "ts": 1795901178,
       "sender": "Tom Swithenbank",
       "count": 1,
-      "message": "345",
+      "message": "343",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3AD3BC353AFA4F374CE9_74844217557181@lid",
+      "ts": 1795901235,
+      "sender": "Leo Seal",
+      "count": 1,
+      "message": "344",
       "away_goal": false,
       "hattrick": false
     }
