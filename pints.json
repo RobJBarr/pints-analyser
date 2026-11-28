@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:28:00.865Z",
+  "updated_at": "2026-11-28T21:28:15.636Z",
   "totals": {
     "Dominic Richards": 38,
     "Tom Swithenbank": 119,
@@ -13,7 +13,7 @@
     "Jack Waller": 10,
     "Leo Seal": 12,
     "Tom Ravenscroft": 9,
-    "Thomas Bebbington": 8,
+    "Thomas Bebbington": 9,
     "Wes Oultram": 6
   },
   "events": [
@@ -2975,6 +2975,15 @@
       "sender": "Rob Barr",
       "count": 1,
       "message": "345",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_AC27DA1C1C7C294A04EA865135C7EF64_21161320702030@lid",
+      "ts": 1795901294,
+      "sender": "Thomas Bebbington",
+      "count": 1,
+      "message": "346",
       "away_goal": false,
       "hattrick": false
     }
