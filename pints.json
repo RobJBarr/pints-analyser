@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-29T19:14:15.854Z",
+  "updated_at": "2026-11-29T20:00:31.127Z",
   "totals": {
     "Dominic Richards": 38,
     "Tom Swithenbank": 122,
-    "Ed Bruckshaw": 36,
+    "Ed Bruckshaw": 38,
     "Matt Davidson": 8,
     "Jack Blewitt": 32,
     "Harry Tilston": 3,
@@ -3085,6 +3085,15 @@
       "message": "356",
       "away_goal": false,
       "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3AB8F8916A8FB905D858_214134301929616@lid",
+      "ts": 1795982429,
+      "sender": "Ed Bruckshaw",
+      "count": 2,
+      "message": "358",
+      "away_goal": false,
+      "hattrick": true
     }
   ],
   "hatties": {
@@ -3094,7 +3103,7 @@
     "Joe Clarke": 1,
     "Jack Waller": 1,
     "Tom Ravenscroft": 1,
-    "Ed Bruckshaw": 1,
+    "Ed Bruckshaw": 2,
     "Amie-Leigh Williams": 1
   },
   "away_goals": {}
