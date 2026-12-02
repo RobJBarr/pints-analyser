@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T20:35:09.344Z",
+  "updated_at": "2026-12-02T20:51:02.774Z",
   "totals": {
-    "Dominic Richards": 41,
+    "Dominic Richards": 42,
     "Tom Swithenbank": 122,
     "Ed Bruckshaw": 40,
     "Matt Davidson": 8,
@@ -3335,6 +3335,15 @@
       "sender": "Joe Clarke",
       "count": 1,
       "message": "386",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3A1B61FD9280907EB7D2_223462954123378@lid",
+      "ts": 1796244660,
+      "sender": "Dominic Richards",
+      "count": 1,
+      "message": "Having it in the Louvre",
       "away_goal": false,
       "hattrick": false
     }
