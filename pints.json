@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-05T14:37:29.471Z",
+  "updated_at": "2026-12-05T14:58:35.467Z",
   "totals": {
     "Dominic Richards": 53,
-    "Tom Swithenbank": 149,
+    "Tom Swithenbank": 111,
     "Ed Bruckshaw": 41,
     "Matt Davidson": 14,
     "Jack Blewitt": 37,
     "Harry Tilston": 3,
     "Joe Clarke": 51,
     "Amie-Leigh Williams": 38,
-    "Rob Barr": 23,
+    "Rob Barr": 18,
     "Jack Waller": 10,
     "Leo Seal": 13,
     "Tom Ravenscroft": 14,
     "Thomas Bebbington": 9,
-    "Wes Oultram": 6,
+    "Wes Oultram": 3,
     "Luke Southerton": 0
   },
   "events": [
@@ -450,7 +450,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A0B72CBB7127C09D2E8_207520018784433@lid",
-      "ts": 1793915156,
+      "ts": 1793915154,
       "sender": "Rob Barr",
       "count": 1,
       "message": "Haters will say it’s AI",
@@ -1250,7 +1250,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A892C722D3CB09A524F_207520018784433@lid",
-      "ts": 1794692354,
+      "ts": 1794692352,
       "sender": "Rob Barr",
       "count": 1,
       "message": "132",
@@ -1690,7 +1690,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3ABB4494F035E3A08B48_207520018784433@lid",
-      "ts": 1795024347,
+      "ts": 1795024345,
       "sender": "Rob Barr",
       "count": 1,
       "message": "180",
@@ -1700,7 +1700,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A0F896D46026680259A_207520018784433@lid",
-      "ts": 1795026215,
+      "ts": 1795026214,
       "sender": "Rob Barr",
       "count": 1,
       "message": "181",
@@ -2169,28 +2169,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A1B0D53FF9A1B7DB1A8_277850192113878@lid",
-      "ts": 1795628804,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "234",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3AAB37E59D03F446642A_277850192113878@lid",
       "ts": 1795630196,
-      "sender": "Tom Swithenbank",
-      "count": 2,
-      "message": "235",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": true
-    },
-    {
-      "id": "false_120363432007021079@g.us_3AD87F771A13793087D7_277850192113878@lid",
-      "ts": 1795630197,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "235",
@@ -2200,7 +2180,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A8BA8540706C09AE118_207520018784433@lid",
-      "ts": 1795714514,
+      "ts": 1795714511,
       "sender": "Rob Barr",
       "count": 1,
       "message": "236",
@@ -2210,7 +2190,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A0BCCC25C1ED297CAB9_207520018784433@lid",
-      "ts": 1795716602,
+      "ts": 1795716593,
       "sender": "Rob Barr",
       "count": 1,
       "message": "237",
@@ -2229,18 +2209,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AA6A8140C8612DDFCE5_277850192113878@lid",
-      "ts": 1795717698,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "238",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "true_120363432007021079@g.us_3A9B964F2F9685D16F93_207520018784433@lid",
-      "ts": 1795718045,
+      "ts": 1795718044,
       "sender": "Rob Barr",
       "count": 1,
       "message": "239",
@@ -2251,16 +2221,6 @@
     {
       "id": "false_120363432007021079@g.us_3AADEA72578E959C5805_277850192113878@lid",
       "ts": 1795719034,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "240",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3AD4221D35F1BFEABF47_277850192113878@lid",
-      "ts": 1795719037,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "240",
@@ -2290,7 +2250,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A2EE9EFE56BBFC0336C_207520018784433@lid",
-      "ts": 1795723049,
+      "ts": 1795723046,
       "sender": "Rob Barr",
       "count": 1,
       "message": "248",
@@ -2369,28 +2329,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A79BE1DCC4F44728A11_277850192113878@lid",
-      "ts": 1795797014,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "255",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3AA9F5DA1EF17FB55578_277850192113878@lid",
       "ts": 1795797732,
-      "sender": "Tom Swithenbank",
-      "count": 2,
-      "message": "256",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": true
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A9AC190BC9725420151_277850192113878@lid",
-      "ts": 1795797733,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "256",
@@ -2401,16 +2341,6 @@
     {
       "id": "false_120363432007021079@g.us_3A5C8CF9173F840AABED_277850192113878@lid",
       "ts": 1795798712,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "258",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A8AC2C98AD27BF0C85B_277850192113878@lid",
-      "ts": 1795798714,
       "sender": "Tom Swithenbank",
       "count": 2,
       "message": "258",
@@ -2429,31 +2359,11 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A959744BA2E06E9FA4A_277850192113878@lid",
-      "ts": 1795802051,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "259",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3AB3C5AD5812B49F1F5B_214134301929616@lid",
       "ts": 1795802717,
       "sender": "Ed Bruckshaw",
       "count": 1,
       "message": "260",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3AE812E5330C39CB9057_277850192113878@lid",
-      "ts": 1795803329,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "261",
       "away_goal": false,
       "type": "image",
       "hattrick": false
@@ -2489,16 +2399,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A757F7EDACC01903E1B_277850192113878@lid",
-      "ts": 1795868284,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "264",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3AFF58A572B0C8483ABA_223462954123378@lid",
       "ts": 1795869708,
       "sender": "Dominic Richards",
@@ -2519,16 +2419,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AB469D6DC0E54349C54_277850192113878@lid",
-      "ts": 1795869730,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "266",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_ACB107836863CD3AC0667A474F0E8E8B_21161320702030@lid",
       "ts": 1795871007,
       "sender": "Thomas Bebbington",
@@ -2540,7 +2430,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3A0D574A5BA65D2E085C_207520018784433@lid",
-      "ts": 1795871035,
+      "ts": 1795871026,
       "sender": "Rob Barr",
       "count": 1,
       "message": "268",
@@ -2551,16 +2441,6 @@
     {
       "id": "false_120363432007021079@g.us_3AFE179F8012485C887C_277850192113878@lid",
       "ts": 1795871469,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "269",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A992D32F894ECF81495_277850192113878@lid",
-      "ts": 1795871472,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "269",
@@ -2589,18 +2469,8 @@
       "hattrick": false
     },
     {
-      "id": "true_120363432007021079@g.us_3AF07BE5DD11F12E7FF2_207520018784433@lid",
-      "ts": 1795872537,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "268",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "true_120363432007021079@g.us_3ACD2E7BD591256F6AB6_207520018784433@lid",
-      "ts": 1795872559,
+      "ts": 1795872553,
       "sender": "Rob Barr",
       "count": 1,
       "message": "272",
@@ -2624,16 +2494,6 @@
       "sender": "Dominic Richards",
       "count": 1,
       "message": "282",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A6587FB55681CB36444_277850192113878@lid",
-      "ts": 1795873614,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "281",
       "away_goal": false,
       "type": "image",
       "hattrick": false
@@ -2669,6 +2529,16 @@
       "hattrick": false
     },
     {
+      "id": "true_120363432007021079@g.us_3A1891C8E22F6E3C228B_207520018784433@lid",
+      "ts": 1795878047,
+      "sender": "Rob Barr",
+      "count": 1,
+      "message": "290",
+      "away_goal": false,
+      "type": "image",
+      "hattrick": false
+    },
+    {
       "id": "false_120363432007021079@g.us_3A207FA2E25F3C7ECDE3_277850192113878@lid",
       "ts": 1795878048,
       "sender": "Tom Swithenbank",
@@ -2679,31 +2549,11 @@
       "hattrick": false
     },
     {
-      "id": "true_120363432007021079@g.us_3A1891C8E22F6E3C228B_207520018784433@lid",
-      "ts": 1795878052,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "290",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A84B64D2F601338C750_276789251305571@lid",
       "ts": 1795878055,
       "sender": "Jack Waller",
       "count": 1,
       "message": "291",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3AED129CC79858F90AD5_277850192113878@lid",
-      "ts": 1795878055,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "289",
       "away_goal": false,
       "type": "image",
       "hattrick": false
@@ -2749,18 +2599,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A247EAD694B5395825E_277850192113878@lid",
-      "ts": 1795880340,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "295",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "true_120363432007021079@g.us_3AE3D0ABB2CC5823497E_207520018784433@lid",
-      "ts": 1795880426,
+      "ts": 1795880424,
       "sender": "Rob Barr",
       "count": 1,
       "message": "296",
@@ -2820,7 +2660,7 @@
     },
     {
       "id": "true_120363432007021079@g.us_3AAEFEFA3D95736F6E60_207520018784433@lid",
-      "ts": 1795883540,
+      "ts": 1795883527,
       "sender": "Rob Barr",
       "count": 1,
       "message": "302",
@@ -2841,16 +2681,6 @@
     {
       "id": "false_120363432007021079@g.us_3A2CA7E1069E85F482CA_277850192113878@lid",
       "ts": 1795883547,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "303",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3ABED1ABB445422A710F_277850192113878@lid",
-      "ts": 1795883559,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "303",
@@ -2909,28 +2739,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3ABA7A4D1FAFF35FB6C2_277850192113878@lid",
-      "ts": 1795886358,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "310",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "true_120363432007021079@g.us_3A0EC38F35F87C70D9B2_207520018784433@lid",
-      "ts": 1795886379,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "311",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "true_120363432007021079@g.us_3A83CDD23737A2F33C95_207520018784433@lid",
-      "ts": 1795886386,
+      "ts": 1795886377,
       "sender": "Rob Barr",
       "count": 1,
       "message": "311",
@@ -2989,16 +2799,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AC8FAEAA7A9497C827F_17703989448958@lid",
-      "ts": 1795886725,
-      "sender": "Wes Oultram",
-      "count": 1,
-      "message": "",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A72D72306640739981D_103942570696740@lid",
       "ts": 1795887166,
       "sender": "Jack Blewitt",
@@ -3039,19 +2839,9 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A6B2CF2CCD15CE0A566_17703989448958@lid",
-      "ts": 1795888498,
-      "sender": "Wes Oultram",
-      "count": 1,
-      "message": "",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A148EDA7AF4D3DC6251_277850192113878@lid",
-      "ts": 1795889393,
-      "sender": "Tom Swithenbank",
+      "id": "true_120363432007021079@g.us_3A129A458420FFF178F9_207520018784433@lid",
+      "ts": 1795889503,
+      "sender": "Rob Barr",
       "count": 1,
       "message": "327",
       "away_goal": false,
@@ -3059,8 +2849,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A0C8F768FC462CAC61E_277850192113878@lid",
-      "ts": 1795889394,
+      "id": "false_120363432007021079@g.us_3A148EDA7AF4D3DC6251_277850192113878@lid",
+      "ts": 1795889393,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "327",
@@ -3129,16 +2919,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A1ED80957AC950F1CCA_17703989448958@lid",
-      "ts": 1795890402,
-      "sender": "Wes Oultram",
-      "count": 1,
-      "message": "",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A1CCAB3719209650CEA_74844217557181@lid",
       "ts": 1795892469,
       "sender": "Leo Seal",
@@ -3159,28 +2939,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AF66F905C48A974F073_277850192113878@lid",
-      "ts": 1795892492,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "337",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "true_120363432007021079@g.us_3A129A458420FFF178F9_207520018784433@lid",
-      "ts": 1795892583,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "327",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "true_120363432007021079@g.us_3A1C9D434A6451A3CB61_207520018784433@lid",
-      "ts": 1795892588,
+      "ts": 1795892566,
       "sender": "Rob Barr",
       "count": 1,
       "message": "338",
@@ -3199,31 +2959,21 @@
       "hattrick": false
     },
     {
-      "id": "true_120363432007021079@g.us_3A4FAEA25444813D01C1_207520018784433@lid",
-      "ts": 1795893723,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "327",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "true_120363432007021079@g.us_3A2BF4DA3F18396DD093_207520018784433@lid",
-      "ts": 1795893724,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "338",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A9A2A6D9586BAEE6216_74844217557181@lid",
       "ts": 1795895588,
       "sender": "Leo Seal",
       "count": 1,
       "message": "340",
+      "away_goal": false,
+      "type": "image",
+      "hattrick": false
+    },
+    {
+      "id": "true_120363432007021079@g.us_3A3CA8A511BA528F8CA0_207520018784433@lid",
+      "ts": 1795895675,
+      "sender": "Rob Barr",
+      "count": 1,
+      "message": "342",
       "away_goal": false,
       "type": "image",
       "hattrick": false
@@ -3249,38 +2999,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A8DC8E0881FE7A63A75_277850192113878@lid",
-      "ts": 1795895746,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "342",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "true_120363432007021079@g.us_3A3CA8A511BA528F8CA0_207520018784433@lid",
-      "ts": 1795898957,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "342",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A52537799095B6F38E9_277850192113878@lid",
       "ts": 1795901176,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "343",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3AD7C3A9AF27E3BF349C_277850192113878@lid",
-      "ts": 1795901178,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "343",
@@ -3299,18 +3019,8 @@
       "hattrick": false
     },
     {
-      "id": "true_120363432007021079@g.us_3AE74955B89F876D599C_207520018784433@lid",
-      "ts": 1795901255,
-      "sender": "Rob Barr",
-      "count": 1,
-      "message": "342",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "true_120363432007021079@g.us_3A1CB5528B8683B7CC25_207520018784433@lid",
-      "ts": 1795901279,
+      "ts": 1795901271,
       "sender": "Rob Barr",
       "count": 1,
       "message": "345",
@@ -3341,16 +3051,6 @@
     {
       "id": "false_120363432007021079@g.us_3AA0A88108AD6087D5AE_277850192113878@lid",
       "ts": 1795905426,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "348",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A5763D080E9E49E0382_277850192113878@lid",
-      "ts": 1795905438,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "348",
@@ -3729,16 +3429,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A305E5BF1623CD9D064_277850192113878@lid",
-      "ts": 1796302966,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "387",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A5A0984D31A259883D2_48614768406724@lid",
       "ts": 1796302971,
       "sender": "Joe Clarke",
@@ -3751,16 +3441,6 @@
     {
       "id": "false_120363432007021079@g.us_3AF8B2699561F9F164D4_277850192113878@lid",
       "ts": 1796304723,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "390",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3AA86B56D6F98BA8466E_277850192113878@lid",
-      "ts": 1796304725,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "390",
@@ -3819,24 +3499,14 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A5E0B08BE0175E88993_277850192113878@lid",
-      "ts": 1796307727,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "407",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A0F5DF27975E19B5E73_277850192113878@lid",
       "ts": 1796310964,
       "sender": "Tom Swithenbank",
-      "count": 2,
+      "count": 1,
       "message": "408",
       "away_goal": false,
       "type": "image",
-      "hattrick": true
+      "hattrick": false
     },
     {
       "id": "false_120363432007021079@g.us_3ABDAE5E314E7E4A8ACC_48614768406724@lid",
@@ -3844,16 +3514,6 @@
       "sender": "Joe Clarke",
       "count": 1,
       "message": "409",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A73DA5AAEAFFB02E6E2_277850192113878@lid",
-      "ts": 1796310966,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "408",
       "away_goal": false,
       "type": "image",
       "hattrick": false
@@ -3871,16 +3531,6 @@
     {
       "id": "false_120363432007021079@g.us_3AC489C5D884F363311D_277850192113878@lid",
       "ts": 1796313559,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "411",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A32289506A62A47FCA9_277850192113878@lid",
-      "ts": 1796313561,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "411",
@@ -3939,28 +3589,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AC87517AB2549482665_277850192113878@lid",
-      "ts": 1796316860,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "416",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3AD5B098833A127325AF_277850192113878@lid",
       "ts": 1796319305,
-      "sender": "Tom Swithenbank",
-      "count": 2,
-      "message": "417",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": true
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A89926D001653C96A3C_277850192113878@lid",
-      "ts": 1796319306,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "417",
@@ -4019,28 +3649,8 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AC5FE0B798C0A903FBD_277850192113878@lid",
-      "ts": 1796322126,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "422",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A3D757A7DC5D30C19F8_277850192113878@lid",
       "ts": 1796325121,
-      "sender": "Tom Swithenbank",
-      "count": 2,
-      "message": "423",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": true
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A74FE414E7D1A2D3B0D_277850192113878@lid",
-      "ts": 1796325122,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "423",
@@ -4099,16 +3709,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3AB2055A81314F2B67F6_277850192113878@lid",
-      "ts": 1796327894,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
       "id": "false_120363432007021079@g.us_3A2A11A455E3CD023FBB_145693897449603@lid",
       "ts": 1796328893,
       "sender": "Matt Davidson",
@@ -4131,16 +3731,6 @@
     {
       "id": "false_120363432007021079@g.us_3A69B4762A238FBA57AE_277850192113878@lid",
       "ts": 1796330333,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "431",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A1DB6DA96549B8E19DD_277850192113878@lid",
-      "ts": 1796330334,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "431",
@@ -4181,16 +3771,6 @@
     {
       "id": "false_120363432007021079@g.us_3A094768101AB234D1CF_277850192113878@lid",
       "ts": 1796333097,
-      "sender": "Tom Swithenbank",
-      "count": 1,
-      "message": "",
-      "away_goal": false,
-      "type": "image",
-      "hattrick": false
-    },
-    {
-      "id": "false_120363432007021079@g.us_3A7D0D9F943B0D21BF88_277850192113878@lid",
-      "ts": 1796333098,
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "",
@@ -4317,11 +3897,21 @@
       "away_goal": false,
       "type": "image",
       "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3AC4F43494481EFDFC5F_277850192113878@lid",
+      "ts": 1796482354,
+      "sender": "Tom Swithenbank",
+      "count": 1,
+      "message": "449",
+      "away_goal": false,
+      "type": "image",
+      "hattrick": false
     }
   ],
   "hatties": {
     "Jack Blewitt": 3,
-    "Tom Swithenbank": 17,
+    "Tom Swithenbank": 12,
     "Dominic Richards": 1,
     "Joe Clarke": 1,
     "Jack Waller": 1,
