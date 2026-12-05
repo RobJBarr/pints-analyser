@@ -1,5 +1,22 @@
 const fs = require('fs');
 const path = require('path');
+// Work around a race in whatsapp-web.js: exposeFunctionIfAbsent only checks window[name],
+// but Puppeteer also tracks bindings itself. If WhatsApp Web navigates while inject() is
+// running, the binding is registered in Puppeteer but not yet on window, so the second
+// inject() throws "window['onQRChangedEvent'] already exists!" from the framenavigated
+// handler (an unhandled rejection that kills the process). The binding is already in place,
+// so treat that case as a no-op. Must be patched before whatsapp-web.js is required, because
+// Client.js destructures this function at load time.
+const wwebjsPuppeteer = require('whatsapp-web.js/src/util/Puppeteer');
+const origExposeFunctionIfAbsent = wwebjsPuppeteer.exposeFunctionIfAbsent;
+wwebjsPuppeteer.exposeFunctionIfAbsent = async (page, name, fn) => {
+  try {
+    await origExposeFunctionIfAbsent(page, name, fn);
+  } catch (e) {
+    if (String(e && e.message).includes('already exists')) return;
+    throw e;
+  }
+};
 const { Client, LocalAuth, MessageMedia } = require('whatsapp-web.js');
 const qrcode = require('qrcode');
 const qrcodeTerminal = require('qrcode-terminal');
@@ -22,6 +39,48 @@ function safeWrite(p,obj){ fs.writeFileSync(p,JSON.stringify(obj,null,2),'utf8')
 
 // Utilities
 function extractNumberFromText(s){ if (!s) return null; const m = s.match(/(\d+)/); return m? parseInt(m[1],10):null; }
+// When an image is sent in HD, WhatsApp sends two messages: an SD "parent" and an HD
+// "associated child" (association type HD_IMAGE_DUAL_UPLOAD) pointing back at the parent.
+// whatsapp-web.js doesn't expose this on Message, so read it from the raw model (m._data).
+function serializeKey(k){
+  if (!k) return null;
+  if (typeof k === 'string') return k;
+  if (k._serialized) return k._serialized;
+  if (k.remote && k.id !== undefined) return `${k.fromMe}_${k.remote._serialized || k.remote}_${k.id}${k.participant ? '_' + (k.participant._serialized || k.participant) : ''}`;
+  return null;
+}
+function getAssociation(raw){
+  if (!raw) return { parentId: null, associationType: null };
+  const assoc = raw.messageAssociation || raw.associatedChildMessage || {};
+  const associationType = raw.associationType || assoc.associationType || null;
+  const parentId = serializeKey(raw.parentMsgKey || assoc.parentMessageKey || assoc.parentMsgKey || raw.associatedParentMsgKey);
+  return { parentId, associationType: associationType != null ? String(associationType) : null };
+}
+// Returns the set of message ids that are HD duplicates of an image already counted.
+function findHdDuplicates(messages){
+  const dupes = new Set();
+  const ids = new Set(messages.map(m => m.id));
+  let prev = null;
+  const sorted = [...messages].sort((a, b) => Number(a.ts) - Number(b.ts));
+  for (const m of sorted){
+    if (m.type !== 'image') continue;
+    // Preferred: WhatsApp's own parent link
+    if ((m.hd_parent_id && ids.has(m.hd_parent_id)) || /HD_IMAGE/i.test(m.association_type || '')) {
+      dupes.add(m.id);
+      continue;
+    }
+    // Fallback for messages fetched without association data: same sender re-sending the
+    // same non-empty caption within a few seconds. (Albums only caption one image, so real
+    // multi-pint posts don't match this.)
+    if (prev && !dupes.has(prev.id) && prev.sender === m.sender && m.text && prev.text === m.text
+        && Math.abs(Number(m.ts) - Number(prev.ts)) <= 15) {
+      dupes.add(m.id);
+      continue;
+    }
+    prev = m;
+  }
+  return dupes;
+}
 function hasPlaneEmoji(text){ if(!text) return false; return /✈|\u2708/.test(text); }
 function markHattricks(events) {
   let streakSender = null;
@@ -54,10 +113,13 @@ function computeTotals(messages){
   let events = [];
   const hatties = {};
   let imageCount = 0;
+  const hdDupes = findHdDuplicates(messages);
+  log(`[COMPUTE] Dropping ${hdDupes.size} HD duplicate images`);
   for (let i=0;i<messages.length;i++){
 
     const m = messages[i];
     if (m.type !== 'image' && m.type !=="video") continue;
+    if (hdDupes.has(m.id)) continue;
     if (m.is_gif) continue; 
     if (m.cancelled) continue;
     
@@ -255,12 +317,13 @@ async function fetchAllMessagesFromChat(chat){
     const type = (m.type === "video" || m.type === 'image') ? 'image' : (m.type || 'text');
     const text = m.caption || m.body || '';
     const reactions = await m.getReactions() || [];
-    
+    const { parentId: hd_parent_id, associationType: association_type } = getAssociation(m._data);
+    if (hd_parent_id || association_type) log(`[FETCH] Associated child message ${id} (type=${association_type}, parent=${hd_parent_id})`);
     const cancelled = reactions.some(item => item.aggregateEmoji === "🚫" || item.aggregateEmoji === "❌");
     if (cancelled){ console.log("Cancelled: ", text);}
     const away_goal = reactions.some(item => item.aggregateEmoji === '✈' || item.aggregateEmoji === '\u2708');
     const is_gif = m.isGif;
-    return { id, ts, sender, type, text, cancelled, away_goal, is_gif, chatId: (chat.id && chat.id._serialized) || chat.id || null, chatName: chat.name || chat.formattedTitle || null };
+    return { id, ts, sender, type, text, cancelled, away_goal, is_gif, hd_parent_id, association_type, chatId: (chat.id && chat.id._serialized) || chat.id || null, chatName: chat.name || chat.formattedTitle || null };
    }));
    log(`[FETCH] Complete: ${normalized.length} messages normalized`);
    return normalized;
