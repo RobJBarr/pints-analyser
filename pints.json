@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T14:40:54.069Z",
+  "updated_at": "2026-12-11T16:21:48.373Z",
   "totals": {
     "Dominic Richards": 53,
     "Tom Swithenbank": 143,
     "Ed Bruckshaw": 47,
     "Matt Davidson": 14,
-    "Jack Blewitt": 43,
+    "Jack Blewitt": 44,
     "Harry Tilston": 3,
     "Joe Clarke": 57,
     "Amie-Leigh Williams": 45,
@@ -3984,6 +3984,15 @@
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "471",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3A623025878AC8E3AB38_103942570696740@lid",
+      "ts": 1797006105,
+      "sender": "Jack Blewitt",
+      "count": 1,
+      "message": "472",
       "away_goal": false,
       "hattrick": false
     }
