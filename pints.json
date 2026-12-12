@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:29:06.261Z",
+  "updated_at": "2026-12-12T21:35:14.665Z",
   "totals": {
     "Dominic Richards": 58,
     "Tom Swithenbank": 161,
@@ -7,7 +7,7 @@
     "Matt Davidson": 20,
     "Jack Blewitt": 66,
     "Harry Tilston": 3,
-    "Joe Clarke": 60,
+    "Joe Clarke": 61,
     "Amie-Leigh Williams": 45,
     "Rob Barr": 18,
     "Jack Waller": 12,
@@ -4497,6 +4497,15 @@
       "sender": "Tom Swithenbank",
       "count": 1,
       "message": "532",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3AEA223627E82A6D5F71_48614768406724@lid",
+      "ts": 1797111312,
+      "sender": "Joe Clarke",
+      "count": 1,
+      "message": "533",
       "away_goal": false,
       "hattrick": false
     }
