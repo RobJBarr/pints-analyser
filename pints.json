@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:47:59.632Z",
+  "updated_at": "2026-12-19T16:02:00.688Z",
   "totals": {
     "Dominic Richards": 62,
     "Tom Swithenbank": 178,
@@ -5014,15 +5014,6 @@
       "hattrick": false
     },
     {
-      "id": "false_120363432007021079@g.us_3A07FC13BF87CED69384_103942570696740@lid",
-      "ts": 1797636618,
-      "sender": "Jack Blewitt",
-      "count": 2,
-      "message": "565",
-      "away_goal": false,
-      "hattrick": true
-    },
-    {
       "id": "false_120363432007021079@g.us_3A4DC468CB5DBD935404_277850192113878@lid",
       "ts": 1797638547,
       "sender": "Tom Swithenbank",
@@ -5048,6 +5039,15 @@
       "message": "568",
       "away_goal": false,
       "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3AB69D9A3AEBF1418A6A_103942570696740@lid",
+      "ts": 1797696117,
+      "sender": "Jack Blewitt",
+      "count": 2,
+      "message": "569",
+      "away_goal": false,
+      "hattrick": true
     }
   ],
   "hatties": {
