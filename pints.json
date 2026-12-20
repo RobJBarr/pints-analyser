@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20T18:33:20.328Z",
+  "updated_at": "2026-12-20T19:13:05.887Z",
   "totals": {
     "Dominic Richards": 62,
     "Tom Swithenbank": 178,
     "Ed Bruckshaw": 52,
-    "Matt Davidson": 25,
+    "Matt Davidson": 26,
     "Jack Blewitt": 100,
     "Harry Tilston": 3,
     "Joe Clarke": 72,
@@ -5154,6 +5154,15 @@
       "sender": "Matt Davidson",
       "count": 1,
       "message": "584",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3A6814F9C83BD67EB677_145693897449603@lid",
+      "ts": 1797793982,
+      "sender": "Matt Davidson",
+      "count": 1,
+      "message": "585",
       "away_goal": false,
       "hattrick": false
     }
