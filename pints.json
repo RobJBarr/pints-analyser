@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:31:16.894Z",
+  "updated_at": "2026-12-23T03:06:04.228Z",
   "totals": {
     "Dominic Richards": 71,
     "Tom Swithenbank": 192,
@@ -8,7 +8,7 @@
     "Jack Blewitt": 102,
     "Harry Tilston": 3,
     "Joe Clarke": 75,
-    "Amie-Leigh Williams": 46,
+    "Amie-Leigh Williams": 47,
     "Rob Barr": 27,
     "Jack Waller": 12,
     "Leo Seal": 24,
@@ -5703,6 +5703,15 @@
       "sender": "Amie-Leigh Williams",
       "count": 1,
       "message": "681",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3A8F81E6B73B8FD90933_170059364331768@lid",
+      "ts": 1797995161,
+      "sender": "Amie-Leigh Williams",
+      "count": 1,
+      "message": "682",
       "away_goal": false,
       "hattrick": false
     }
