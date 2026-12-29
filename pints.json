@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:18:31.313Z",
+  "updated_at": "2026-12-29T23:25:26.018Z",
   "totals": {
     "Dominic Richards": 90,
     "Tom Swithenbank": 207,
@@ -14,7 +14,7 @@
     "Leo Seal": 34,
     "Tom Ravenscroft": 24,
     "Thomas Bebbington": 27,
-    "Wes Oultram": 12,
+    "Wes Oultram": 13,
     "Luke Southerton": 0
   },
   "events": [
@@ -7251,6 +7251,15 @@
       "sender": "Dominic Richards",
       "count": 1,
       "message": "860",
+      "away_goal": false,
+      "hattrick": false
+    },
+    {
+      "id": "false_120363432007021079@g.us_3A389C3A7B9E18CC7F71_17703989448958@lid",
+      "ts": 1798586719,
+      "sender": "Wes Oultram",
+      "count": 1,
+      "message": "",
       "away_goal": false,
       "hattrick": false
     }
